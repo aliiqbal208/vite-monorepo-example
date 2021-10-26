@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
-    "dev": "yarn storybook",
-    "build": "lerna run build",
-    "build:watch": "lerna run build:watch",
+    "dev": "node init && yarn storybook",
+    "build": "node init && lerna run build",
+    "build:watch": "node init && lerna run build:watch",
     "lint": "lerna run lint",
     "test": "jest && yarn tsc",
     "test:watch": "jest --watch",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook -o docs-build",
+    "build-storybook": "node init && build-storybook -o docs-build",
     "tsc": "lerna run tsc",
     "postinstall": "yarn build",
     "update": "yarn upgrade --latest"

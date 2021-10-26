@@ -8,4 +8,4 @@ module.exports = {
     "^.+\\.(js|ts|tsx)$": "babel-jest",
   },
   verbose: true,
-}
+};

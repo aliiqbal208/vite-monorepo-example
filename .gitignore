@@ -7,6 +7,6 @@ lerna-debug.log
 .idea
 
 .npmrc
-.env
 
 yarn-error.log
+config.bat
